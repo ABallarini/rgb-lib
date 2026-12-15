@@ -1,0 +1,5 @@
+generated/
+bin/
+obj/
+smoke/bin/
+smoke/obj/
