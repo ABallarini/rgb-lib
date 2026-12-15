@@ -11,6 +11,7 @@ These are the officially supported languages:
 | Language | Tool   | Platform              | Location         |
 | -------- | ------ | --------------------- | ---------------- |
 | C        | c-ffi  | Linux, macOS, Windows | [c-ffi]          |
+| C#       | uniffi | Linux, macOS, Windows | [csharp]         |
 | C++      | c-ffi  | Linux, macOS, Windows | [c-ffi]          |
 | Kotlin   | uniffi | android               | [rgb-lib-kotlin] |
 | Node.js  | c-ffi  | Linux, macOS, Windows | [rgb-lib-nodejs] |
@@ -27,13 +28,12 @@ These are the unofficially supported languages:
 | Language | Tool   | Platform              | Location         |
 | -------- | ------ | --------------------- | ---------------- |
 | Go       | uniffi | Linux, macOS          | [rgb-lib-go]     |
-| C#       | c-ffi  | Linux, macOS, Windows | [rgb-lib-c-sharp]|
 
 [rgb-lib-go]: https://github.com/Utexo-protocol/rgb-lib-go
 [rgb-lib-kotlin]: https://github.com/RGB-Tools/rgb-lib-kotlin
 [rgb-lib-nodejs]: https://github.com/RGB-Tools/rgb-lib-nodejs
 [rgb-lib-python]: https://github.com/RGB-Tools/rgb-lib-python
 [rgb-lib-swift]: https://github.com/RGB-Tools/rgb-lib-swift
-[rgb-lib-c-sharp]: https://github.com/UTEXO-Protocol/rgb-lib-c-sharp
 [c-ffi]: c-ffi/
+[csharp]: csharp/
 [uniffi]: uniffi/

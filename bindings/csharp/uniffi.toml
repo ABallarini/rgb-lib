@@ -1,0 +1,4 @@
+[bindings.csharp]
+namespace = "RgbLib"
+cdylib_name = "rgblibuniffi"
+access_modifier = "public"
